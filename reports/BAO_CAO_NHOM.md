@@ -2,7 +2,8 @@
 
 Học phần: Trực quan hóa dữ liệu với Python  
 Dữ liệu: `owid-energy-data.csv` (Our World in Data)  
-Nhóm trưởng: Đặng Hoàng Ân — MSSV 206014982
+Nhóm trưởng: Đặng Hoàng Ân — MSSV 206014982  
+Giảng viên: Lê Minh Thanh
 
 Bản LaTeX đầy đủ nằm tại `reports/uth_latex/`. File Markdown này dùng để xuất `.docx`.
 
