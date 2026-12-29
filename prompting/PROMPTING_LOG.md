@@ -13,7 +13,7 @@ Quy định:
 
 | Thành viên | Họ và tên | MSSV (9 số cuối) |
 | --- | --- | --- |
-| Thành viên 1 | Đặng Hoàng Ân | 206014982 |
+| Nhóm trưởng / Thành viên 1 | Đặng Hoàng Ân | 206014982 |
 | Thành viên 2 | Phan Huỳnh Vũ Duy | 206012436 |
 | Thành viên 3 | Nguyễn Anh Duy | 206008860 |
 

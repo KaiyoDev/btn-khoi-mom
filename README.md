@@ -4,7 +4,8 @@
 **Bài thực hành:** Trực quan hóa dữ liệu năng lượng toàn cầu  
 **Dữ liệu:** `data/owid-energy-data.csv` (Our World in Data)  
 **Công cụ:** NumPy, Pandas, Matplotlib, Seaborn, Plotly  
-**Hình thức:** bài tập nhóm 3 thành viên
+**Hình thức:** bài tập nhóm 3 thành viên  
+**Nhóm trưởng:** Đặng Hoàng Ân (MSSV 206014982)
 
 Đây là **khung bài (scaffold)** để cả nhóm bắt đầu làm. Repo đã có cấu trúc thư mục, notebook khung, mẫu báo cáo và nhật ký prompting. **Chưa có lời giải.** Mỗi người tự viết mã Python, tự chú thích bằng lời của mình và tự giải trình số liệu từ lát cắt dữ liệu theo MSSV.
 
@@ -33,7 +34,7 @@ Chỉ dùng **9 số cuối MSSV**. Không dùng dãy số dài hơn.
 
 | Vai trò | Họ và tên | MSSV (9 số cuối) | K | frac | Notebook | Nhánh Git |
 | --- | --- | --- | --- | --- | --- | --- |
-| Thành viên 1 | Đặng Hoàng Ân | 206014982 | 2 | 0.82 | `notebooks/thanh_vien_1_206014982.ipynb` | `tv1-206014982` |
+| Nhóm trưởng / Thành viên 1 | Đặng Hoàng Ân | 206014982 | 2 | 0.82 | `notebooks/thanh_vien_1_206014982.ipynb` | `tv1-206014982` |
 | Thành viên 2 | Phan Huỳnh Vũ Duy | 206012436 | 6 | 0.86 | `notebooks/thanh_vien_2_206012436.ipynb` | `tv2-206012436` |
 | Thành viên 3 | Nguyễn Anh Duy | 206008860 | 10 | 0.90 | `notebooks/thanh_vien_3_206008860.ipynb` | `tv3-206008860` |
 
@@ -59,7 +60,10 @@ btn-khoi-mom/
 │   └── owid-energy-data.csv               # Bộ dữ liệu gốc, không chỉnh sửa file này
 ├── docs/
 │   ├── HUONG_DAN_TOM_TAT.md               # Tóm tắt yêu cầu giảng viên + checklist
-│   └── PHAN_CONG.md                       # Phân công, việc chung, checkbox tiến độ
+│   ├── PHAN_CONG.md                       # Phân công, việc chung, mốc tiến độ
+│   ├── CHECKLIST_206014982.md             # Checklist GitHub của Đặng Hoàng Ân
+│   ├── CHECKLIST_206012436.md             # Checklist GitHub của Phan Huỳnh Vũ Duy
+│   └── CHECKLIST_206008860.md             # Checklist GitHub của Nguyễn Anh Duy
 ├── notebooks/
 │   ├── thanh_vien_1_206014982.ipynb       # Notebook Đặng Hoàng Ân
 │   ├── thanh_vien_2_206012436.ipynb       # Notebook Phan Huỳnh Vũ Duy
@@ -87,7 +91,8 @@ Mô tả ngắn:
 | `data/owid-energy-data.csv` | Nguồn duy nhất. Notebook đọc bằng đường dẫn `../data/owid-energy-data.csv` |
 | `notebooks/*.ipynb` | Mỗi người chỉ làm trên notebook của mình. Ô cấu hình + import đã có; các ô sau là `# TODO:` |
 | `figures/` | Ảnh tĩnh Seaborn (và ảnh Plotly nếu xuất). Đặt tên có MSSV để khỏi lẫn |
-| `docs/PHAN_CONG.md` | Cập nhật checkbox khi xong việc |
+| `docs/PHAN_CONG.md` | Phân công nhóm trưởng, việc chung, mốc tiến độ, checkbox |
+| `docs/CHECKLIST_*.md` | Checklist dán vào GitHub Issue của từng người |
 | `prompting/PROMPTING_LOG.md` | Ghi mỗi lần dùng AI |
 | `scripts/build_report.sh` | Cần `pandoc` trên máy |
 
@@ -334,7 +339,7 @@ git push -u origin tv1-206014982
 
 ### 5. Pull Request vào `main`
 
-Mở PR từ nhánh cá nhân vào `main`. Mô tả đã làm bước nào, đã Run All chưa. Nguyễn Anh Duy hỗ trợ merge sau khi checklist đạt.
+Mở PR từ nhánh cá nhân vào `main`. Mô tả đã làm bước nào, đã Run All chưa. **Đặng Hoàng Ân (nhóm trưởng)** review và merge khi checklist đạt. Nguyễn Anh Duy đối chiếu checklist nộp bài trước khi nhóm trưởng merge.
 
 Phần file chung (`reports/`, `prompting/PROMPTING_LOG.md`, `docs/PHAN_CONG.md`): thống nhất một người sửa tại một thời điểm, hoặc báo nhóm trước khi sửa.
 
@@ -361,28 +366,56 @@ Nếu vẫn conflict (thường ở file chung, hoặc lỡ sửa nhầm noteboo
 
 ## Phân công và tiến độ
 
-Chi tiết đầy đủ nằm ở [docs/PHAN_CONG.md](docs/PHAN_CONG.md). Tóm tắt:
+**Nhóm trưởng: Đặng Hoàng Ân.** Chi tiết đầy đủ nằm ở [docs/PHAN_CONG.md](docs/PHAN_CONG.md). Checklist dán GitHub Issue: [docs/CHECKLIST_206014982.md](docs/CHECKLIST_206014982.md), [docs/CHECKLIST_206012436.md](docs/CHECKLIST_206012436.md), [docs/CHECKLIST_206008860.md](docs/CHECKLIST_206008860.md).
 
-**Bài cá nhân:** cả 3 người đều tự làm 6 bước + 5 nhóm biểu đồ + 3 câu hỏi trên MSSV của mình.
+Mỗi người đóng góp **100%**:
+
+- Làm đủ notebook cá nhân: 6 bước + 5 nhóm biểu đồ + 3 câu hỏi trên lát cắt MSSV của mình.
+- Tự viết phần kết quả của mình trong báo cáo.
+- Tự ghi mục prompting log của mình.
 
 **Việc chung:**
 
 | Việc chung | Người phụ trách |
 | --- | --- |
-| Tổng hợp báo cáo nhóm, xuất `.docx` và `.pdf` | Đặng Hoàng Ân |
-| Tổng hợp nhật ký prompting | Phan Huỳnh Vũ Duy |
-| Đối chiếu checklist nộp bài, hỗ trợ merge PR | Nguyễn Anh Duy |
+| Điều phối, review và merge PR vào `main` | Đặng Hoàng Ân (nhóm trưởng) |
+| Tổng hợp báo cáo nhóm, viết mở đầu/kết luận, xuất `.docx` và `.pdf` | Đặng Hoàng Ân (nhóm trưởng) |
+| Tổng hợp `PROMPTING_LOG.md` | Phan Huỳnh Vũ Duy |
+| Viết phần so sánh 3 lát cắt dữ liệu | Phan Huỳnh Vũ Duy |
+| Gom / kiểm tra ảnh biểu đồ trong `figures/` | Phan Huỳnh Vũ Duy |
+| Kiểm thử Run All cả 3 notebook | Nguyễn Anh Duy |
+| Đối chiếu checklist nộp bài (số liệu khớp output, hậu tố `_MSSV`, tiêu đề có MSSV+K) | Nguyễn Anh Duy |
+| Viết phần Câu 2 tổng hợp nhóm (chọn thư viện theo bối cảnh) | Nguyễn Anh Duy |
+
+### Mốc tiến độ (placeholder)
+
+Nhóm trưởng điền hạn thật sau khi biết deadline nộp bài.
+
+| Mốc | Việc cần xong | Phụ trách chính | Hạn |
+| --- | --- | --- | --- |
+| M0 | Cài môi trường, chạy được ô cấu hình | Cả 3 người | `_YYYY-MM-DD_` |
+| M1 | Xong bước 1–6 | Cả 3 người | `_YYYY-MM-DD_` |
+| M2 | Xong 5 nhóm biểu đồ, lưu ảnh | Cả 3 người | `_YYYY-MM-DD_` |
+| M3 | Xong 3 câu hỏi, Run All notebook cá nhân | Cả 3 người | `_YYYY-MM-DD_` |
+| M4 | Viết phần báo cáo cá nhân + prompting cá nhân | Cả 3 người | `_YYYY-MM-DD_` |
+| M5 | Gom ảnh, tổng hợp prompting, so sánh 3 lát cắt | Phan Huỳnh Vũ Duy | `_YYYY-MM-DD_` |
+| M6 | Run All 3 notebook, checklist, Câu 2 tổng hợp | Nguyễn Anh Duy | `_YYYY-MM-DD_` |
+| M7 | Tổng hợp báo cáo, xuất docx/pdf, merge PR | Đặng Hoàng Ân | `_YYYY-MM-DD_` |
+| M8 | Đọc lại và nộp | Cả nhóm, nhóm trưởng chốt | `_YYYY-MM-DD_` |
 
 Đánh dấu khi xong (đồng bộ với `docs/PHAN_CONG.md`):
 
-### Đặng Hoàng Ân — 206014982
+### Đặng Hoàng Ân — nhóm trưởng — 206014982
 
 - [ ] Chạy được ô cấu hình (`K = 2`, `frac = 0.82`)
 - [ ] Xong bước 1–6, biến có hậu tố `_206014982`
 - [ ] Xong 5 nhóm biểu đồ, tiêu đề có MSSV và K
 - [ ] Trả lời câu hỏi 1–3
-- [ ] Run All không lỗi
-- [ ] Ghi prompting log
+- [ ] Run All notebook của mình không lỗi
+- [ ] Viết mục kết quả cá nhân trong báo cáo
+- [ ] Ghi prompting log cá nhân
+- [ ] Điều phối nhóm, review và merge PR vào `main`
+- [ ] Viết mở đầu và kết luận
 - [ ] Tổng hợp báo cáo và xuất `.docx` + `.pdf`
 - [ ] Mở PR vào `main`
 
@@ -392,8 +425,11 @@ Chi tiết đầy đủ nằm ở [docs/PHAN_CONG.md](docs/PHAN_CONG.md). Tóm t
 - [ ] Xong bước 1–6, biến có hậu tố `_206012436`
 - [ ] Xong 5 nhóm biểu đồ, tiêu đề có MSSV và K
 - [ ] Trả lời câu hỏi 1–3
-- [ ] Run All không lỗi
+- [ ] Run All notebook của mình không lỗi
+- [ ] Viết mục kết quả cá nhân trong báo cáo
 - [ ] Ghi prompting cá nhân và tổng hợp `prompting/PROMPTING_LOG.md`
+- [ ] Viết phần so sánh 3 lát cắt dữ liệu
+- [ ] Gom / kiểm tra ảnh trong `figures/`
 - [ ] Mở PR vào `main`
 
 ### Nguyễn Anh Duy — 206008860
@@ -402,9 +438,12 @@ Chi tiết đầy đủ nằm ở [docs/PHAN_CONG.md](docs/PHAN_CONG.md). Tóm t
 - [ ] Xong bước 1–6, biến có hậu tố `_206008860`
 - [ ] Xong 5 nhóm biểu đồ, tiêu đề có MSSV và K
 - [ ] Trả lời câu hỏi 1–3
-- [ ] Run All không lỗi
-- [ ] Ghi prompting log
-- [ ] Đối chiếu checklist cả nhóm và hỗ trợ merge PR
+- [ ] Run All notebook của mình không lỗi
+- [ ] Viết mục kết quả cá nhân trong báo cáo
+- [ ] Ghi prompting log cá nhân
+- [ ] Kiểm thử Run All cả 3 notebook
+- [ ] Đối chiếu checklist nộp bài
+- [ ] Viết phần Câu 2 tổng hợp nhóm
 - [ ] Mở PR vào `main`
 
 ---
@@ -426,7 +465,7 @@ Mỗi lần dùng ChatGPT, Cursor, Grok, Gemini, Copilot hoặc công cụ tươ
 
 Quy định:
 
-- Mỗi người ghi vào mục của mình; Phan Huỳnh Vũ Duy tổng hợp trước khi nộp.
+- Mỗi người ghi vào mục của mình; Phan Huỳnh Vũ Duy tổng hợp trước khi nộp. Nhóm trưởng Đặng Hoàng Ân kiểm tra file đã đủ trước khi xuất báo cáo.
 - Nếu không dùng AI, ghi rõ “không dùng AI”.
 - Không dán nguyên mã giải sẵn vào notebook. Nếu lấy gợi ý, phải tự chạy lại và đối chiếu số liệu.
 - Cột “Đã chỉnh sửa gì” không để trống nếu đã dùng gợi ý của AI.
@@ -462,7 +501,7 @@ Script tạo:
 
 Nếu PDF lỗi vì thiếu LaTeX, xem mục cài đặt ở trên, hoặc xuất PDF từ Word / dùng engine khác.
 
-Người phụ trách tổng hợp báo cáo: **Đặng Hoàng Ân**. Cả nhóm đọc lại trước khi nộp.
+Người phụ trách tổng hợp báo cáo, viết mở đầu/kết luận và xuất file: **Đặng Hoàng Ân (nhóm trưởng)**. Mỗi người vẫn phải tự viết phần kết quả của mình trước. Cả nhóm đọc lại trước khi nộp.
 
 ---
 
@@ -487,7 +526,7 @@ Người phụ trách tổng hợp báo cáo: **Đặng Hoàng Ân**. Cả nhóm
 - [ ] `reports/BAO_CAO_NHOM.docx` và `reports/BAO_CAO_NHOM.pdf` đã xuất, số liệu khớp notebook
 - [ ] PR đã merge vào `main` (hoặc giảng viên nhận đúng bộ file nộp)
 
-Người đối chiếu checklist: **Nguyễn Anh Duy**.
+Người đối chiếu checklist và kiểm thử Run All cả 3 notebook: **Nguyễn Anh Duy**. Người review và merge PR: **Đặng Hoàng Ân (nhóm trưởng)**.
 
 ---
 
@@ -521,6 +560,9 @@ Khi viết báo cáo, ghi nguồn dữ liệu. Không chỉnh sửa file CSV g�
 ## Tài liệu liên quan trong repo
 
 - [docs/HUONG_DAN_TOM_TAT.md](docs/HUONG_DAN_TOM_TAT.md) — tóm tắt yêu cầu giảng viên
-- [docs/PHAN_CONG.md](docs/PHAN_CONG.md) — phân công và tiến độ
+- [docs/PHAN_CONG.md](docs/PHAN_CONG.md) — phân công, nhóm trưởng và tiến độ
+- [docs/CHECKLIST_206014982.md](docs/CHECKLIST_206014982.md) — checklist GitHub Đặng Hoàng Ân
+- [docs/CHECKLIST_206012436.md](docs/CHECKLIST_206012436.md) — checklist GitHub Phan Huỳnh Vũ Duy
+- [docs/CHECKLIST_206008860.md](docs/CHECKLIST_206008860.md) — checklist GitHub Nguyễn Anh Duy
 - [reports/BAO_CAO_NHOM_TEMPLATE.md](reports/BAO_CAO_NHOM_TEMPLATE.md) — dàn ý báo cáo
 - [prompting/PROMPTING_LOG.md](prompting/PROMPTING_LOG.md) — nhật ký prompting

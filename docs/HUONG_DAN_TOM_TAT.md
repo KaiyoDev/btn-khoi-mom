@@ -60,4 +60,4 @@ Trả lời trong notebook **và** trong báo cáo. Số liệu phải lấy t�
 
 ## 6. Việc nhóm 3 người
 
-Mỗi người làm đủ mục 1–5 trên MSSV của mình. Phân công phần chung xem [PHAN_CONG.md](PHAN_CONG.md).
+Mỗi người làm đủ mục 1–5 trên MSSV của mình. Nhóm trưởng là Đặng Hoàng Ân. Phân công phần chung xem [PHAN_CONG.md](PHAN_CONG.md).

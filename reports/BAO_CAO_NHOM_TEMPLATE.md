@@ -13,11 +13,17 @@ Dữ liệu: `owid-energy-data.csv` (Our World in Data)
 - Học phần: Trực quan hóa dữ liệu với Python
 - Tên bài: Trực quan hóa dữ liệu năng lượng toàn cầu
 - Nhóm: _Điền tên nhóm_
-- Thành viên 1: Đặng Hoàng Ân — MSSV: 206014982
+- Nhóm trưởng / Thành viên 1: Đặng Hoàng Ân — MSSV: 206014982
 - Thành viên 2: Phan Huỳnh Vũ Duy — MSSV: 206012436
 - Thành viên 3: Nguyễn Anh Duy — MSSV: 206008860
 - Giảng viên: _Điền_
 - Ngày nộp: _Điền_
+
+---
+
+## Mở đầu
+
+_Đặng Hoàng Ân (nhóm trưởng) viết mục này: giới thiệu đề tài, dữ liệu, mục tiêu bài._
 
 ---
 
@@ -27,9 +33,9 @@ Mỗi thành viên hoàn thành **100%** bài cá nhân trên lát cắt dữ li
 
 | Thành viên | MSSV | K | frac | Việc cá nhân | Việc chung | Mức đóng góp |
 | --- | --- | --- | --- | --- | --- | --- |
-| Đặng Hoàng Ân | 206014982 | 2 | 0.82 | 6 bước + 5 nhóm biểu đồ + 3 câu hỏi | Tổng hợp báo cáo | 100% |
-| Phan Huỳnh Vũ Duy | 206012436 | 6 | 0.86 | 6 bước + 5 nhóm biểu đồ + 3 câu hỏi | Tổng hợp prompting log | 100% |
-| Nguyễn Anh Duy | 206008860 | 10 | 0.90 | 6 bước + 5 nhóm biểu đồ + 3 câu hỏi | Checklist và merge | 100% |
+| Đặng Hoàng Ân (nhóm trưởng) | 206014982 | 2 | 0.82 | Notebook + mục 2 + prompting cá nhân | Điều phối, merge PR, tổng hợp báo cáo, mở đầu/kết luận, xuất docx/pdf | 100% |
+| Phan Huỳnh Vũ Duy | 206012436 | 6 | 0.86 | Notebook + mục 3 + prompting cá nhân | Tổng hợp prompting log, so sánh 3 lát cắt, gom ảnh `figures/` | 100% |
+| Nguyễn Anh Duy | 206008860 | 10 | 0.90 | Notebook + mục 4 + prompting cá nhân | Run All 3 notebook, checklist nộp bài, Câu 2 tổng hợp nhóm | 100% |
 
 Mô tả ngắn cách nhóm phối hợp (nhánh Git, PR, người tổng hợp):
 
@@ -128,6 +134,8 @@ MSSV: 206008860 · K: 10 · frac: 0.90 · số dòng sau lấy mẫu: _…_
 
 ## 5. So sánh ba lát cắt dữ liệu
 
+_Phan Huỳnh Vũ Duy viết mục này, lấy số liệu từ 3 notebook._
+
 Ba thành viên dùng cùng file gốc nhưng `frac` và `random_state=MSSV` khác nhau, nên mẫu khác nhau. So sánh bằng số liệu thật từ từng notebook.
 
 | Chỉ số | Đặng Hoàng Ân | Phan Huỳnh Vũ Duy | Nguyễn Anh Duy |
@@ -146,7 +154,15 @@ _Điền_
 
 ---
 
+## Câu 2 tổng hợp nhóm
+
+_Nguyễn Anh Duy viết mục này: chọn Seaborn hay Plotly cho PDF in giấy và dashboard nội bộ, dựa trên thực hành của cả nhóm._
+
+---
+
 ## 6. Kết luận
+
+_Đặng Hoàng Ân (nhóm trưởng) viết mục này._
 
 - Những gì nhóm quan sát được từ dữ liệu năng lượng: _…_
 - Seaborn phù hợp việc gì, Plotly phù hợp việc gì (dựa trên thực hành): _…_
