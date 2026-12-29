@@ -1,0 +1,27 @@
+\chapter{PHƯƠNG PHÁP THỰC HIỆN}
+\label{chap:method}
+
+\section{Sáu bước tiền xử lý}
+\begin{enumerate}
+    \item Đọc CSV, xem số dòng, số cột, kiểu dữ liệu, phạm vi năm và giá trị thiếu.
+    \item Bỏ dòng thiếu \texttt{iso\_code}, giữ \texttt{year >= 2000}, chọn 15 cột trọng tâm.
+    \item Lấy mẫu \texttt{sample(frac, random\_state=MSSV)} trước khi làm sạch sâu.
+    \item \texttt{dropna} trên 4 cột chính dùng để vẽ: năng lượng sơ cấp, năng lượng/người, sản lượng điện, phát thải. Không bỏ dòng theo \texttt{gdp}.
+    \item Tạo cột nhóm Cao/Thấp và cột \texttt{log1p}; tính ngưỡng phân vị $[K\%, 100-K\%]$.
+    \item Tính mean, median, std; lập bảng Top 8, bảng năm--quốc gia, ma trận tương quan và tổng điện theo nguồn.
+\end{enumerate}
+
+\section{Năm nhóm biểu đồ}
+Mỗi nhóm vẽ trên lát cắt đã làm sạch của chính người đó.
+\begin{itemize}
+    \item Nhóm 1: histogram \texttt{log1p} tô màu theo nhóm Cao/Thấp.
+    \item Nhóm 2: Top 8 quốc gia theo tiêu thụ trung bình, boxplot và bar ngang, xếp giảm dần.
+    \item Nhóm 3: scatter sản lượng điện--phát thải và heatmap tương quan.
+    \item Nhóm 4: đường xu hướng 5 nước; năm không lọt mẫu làm đường bị ngắt.
+    \item Nhóm 5: vành khuyên tỷ trọng 6 nguồn điện.
+\end{itemize}
+
+Tiêu đề mọi hình có MSSV và $K$. Nhãn trục có đơn vị. Ảnh tĩnh lưu trong \texttt{figures/} với MSSV trong tên file.
+
+\section{Cách đối chiếu số liệu}
+Mọi số trong báo cáo lấy từ output notebook đã chạy. Ba notebook nằm tại \texttt{notebooks/thanh\_vien\_1\_206014982.ipynb}, \texttt{notebooks/thanh\_vien\_2\_206012436.ipynb} và \texttt{notebooks/thanh\_vien\_3\_206008860.ipynb}.

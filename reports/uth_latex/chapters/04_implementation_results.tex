@@ -1,0 +1,110 @@
+\chapter{KẾT QUẢ THỰC HIỆN}
+\label{chap:results}
+
+\section{Kết quả Đặng Hoàng Ân}
+MSSV 206014982, $K=2$, \texttt{frac}=0.82. Sau lấy mẫu còn 4.443 dòng; sau \texttt{dropna} 4 cột chính còn 4.185 dòng. Cột \texttt{gdp} vẫn thiếu 1.083/4.185 dòng và được giữ lại.
+
+Trên mẫu sạch, \texttt{primary\_energy\_consumption} có mean = 704,35 TWh, median = 43,51 TWh, std = 3.060,46 TWh. Mean lớn hơn median 660,84 TWh. Sau \texttt{log1p}, skew giảm từ 9,09 xuống 0,25.
+
+Top 8 theo tiêu thụ trung bình: China 30.541,02 TWh; United States 26.143,89; Russia 8.004,01; India 7.158,76; Japan 5.597,88; Canada 3.883,67; Germany 3.814,17; Brazil 3.137,41. Tương quan sản lượng điện và phát thải = 0,9804. Than chiếm 176.353,93 TWh, khoảng 41,10\% tổng 6 nguồn.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{seaborn_hist_206014982.png}
+    \caption{Phân phối log1p năng lượng sơ cấp của Đặng Hoàng Ân}
+    \label{fig:an_hist}
+    \source{Notebook MSSV 206014982}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{seaborn_top8_206014982.png}
+    \caption{Top 8 quốc gia trên lát cắt MSSV 206014982}
+    \label{fig:an_top8}
+    \source{Notebook MSSV 206014982}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\textwidth]{seaborn_scatter_206014982.png}
+    \caption{Tương quan sản lượng điện và phát thải, MSSV 206014982}
+    \label{fig:an_scatter}
+    \source{Notebook MSSV 206014982}
+\end{figure}
+
+Câu 1: phân phối gốc lệch phải; sau \texttt{log1p} histogram trải đều hơn và hiện hai cụm Thấp/Cao. Câu 2: nhóm 2 và nhóm 3 đều chọn Seaborn cho PDF, Plotly cho dashboard. Câu 3: ngoại lai chính China 2023, $X=9.456,45$ TWh, $Y=5.513,50$; điểm đối chiếu United States 2020, $X=4.043,18$ TWh, $Y=1.664,71$, vì Mỹ dùng nhiều khí, hạt nhân và tái tạo, ít than hơn Trung Quốc.
+
+\section{Kết quả Phan Huỳnh Vũ Duy}
+MSSV 206012436, $K=6$, \texttt{frac}=0.86. Sau lấy mẫu còn 4.659 dòng; sau xử lý thiếu còn 4.391 dòng.
+
+Mean = 705,310 TWh, median = 43,979 TWh, std (\texttt{ddof}=0) = 3.047,670 TWh, lệch mean $-$ median = 661,331 TWh. Skew giảm từ 9,081 xuống 0,245 sau \texttt{log1p}.
+
+Top 8: China 29.815,33; United States 26.103,53; Russia 7.924,80; India 6.861,32; Japan 5.602,28; Canada 3.866,32; Germany 3.785,01; South Korea 3.214,00 TWh. Tương quan điện--phát thải = 0,980136. Tổng 6 nguồn: than 183.657,87 TWh (40,94\%).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\textwidth]{nhom2_top8_206012436.png}
+    \caption{Top 8 quốc gia trên lát cắt MSSV 206012436}
+    \label{fig:duy_top8}
+    \source{Notebook MSSV 206012436}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\textwidth]{nhom3_tuong_quan_206012436.png}
+    \caption{Tương quan điện và phát thải, MSSV 206012436}
+    \label{fig:duy_scatter}
+    \source{Notebook MSSV 206012436}
+\end{figure}
+
+Câu 3 của bạn Duy chọn China 2023: $X=9.456,45$ TWh, $Y=5.513,50$ MtCO2e; điện than 5.752,74 TWh, khoảng 60,83\% sản lượng điện của dòng đó.
+
+\section{Kết quả Nguyễn Anh Duy}
+MSSV 206008860, $K=10$, \texttt{frac}=0.90. Sau lấy mẫu còn 4.876 dòng; sau xử lý thiếu còn 4.588 dòng.
+
+Mean = 708,3617 TWh, median = 44,0605 TWh, std = 3.066,4781 TWh, lệch 664,3012 TWh. Skew giảm từ 9,2794 xuống 0,2404 sau \texttt{log1p}.
+
+Top 8: China 30.206,81; United States 26.108,21; Russia 7.963,02; India 6.861,32; Japan 5.676,93; Canada 3.839,42; Germany 3.769,73; Brazil 3.152,35 TWh. Tương quan điện--phát thải khoảng 0,981. Than chiếm 193.801,96 TWh, 41,07\% tổng 6 nguồn.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\textwidth]{seaborn_nhom2_top8_206008860.png}
+    \caption{Top 8 quốc gia trên lát cắt MSSV 206008860}
+    \label{fig:tv3_top8}
+    \source{Notebook MSSV 206008860}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\textwidth]{seaborn_nhom3_tuong_quan_206008860.png}
+    \caption{Tương quan điện và phát thải, MSSV 206008860}
+    \label{fig:tv3_scatter}
+    \source{Notebook MSSV 206008860}
+\end{figure}
+
+Câu 3 của bạn Nguyễn Anh Duy chọn China 2024: $X=10.086,88$ TWh, $Y=5.602,24$ MtCO2e; điểm đối chiếu France 2024 có phát thải thấp vì tỷ trọng điện hạt nhân cao.
+
+\section{So sánh ba lát cắt}
+
+\begin{table}[H]
+    \caption{So sánh ba lát cắt theo MSSV}
+    \label{tab:sosanh}
+    \centering
+    \small
+    \begin{tabular}{|l|c|c|c|}
+        \hline
+        \textbf{Chỉ số} & \textbf{Ân} & \textbf{Vũ Duy} & \textbf{Anh Duy} \\ \hline
+        Số dòng sau lấy mẫu & 4.443 & 4.659 & 4.876 \\ \hline
+        Số dòng sau làm sạch & 4.185 & 4.391 & 4.588 \\ \hline
+        Mean tiêu thụ (TWh) & 704,35 & 705,310 & 708,3617 \\ \hline
+        Median tiêu thụ (TWh) & 43,51 & 43,979 & 44,0605 \\ \hline
+        Top 1 quốc gia & China & China & China \\ \hline
+        Tương quan điện--phát thải & 0,9804 & 0,9801 & 0,981 \\ \hline
+    \end{tabular}
+    \source{Output ba notebook cá nhân}
+\end{table}
+
+Ba mẫu cùng kết luận chính: phân phối lệch phải, China đứng đầu Top 8, sản lượng điện và phát thải tương quan rất mạnh, than là nguồn điện lớn nhất. Khác biệt nằm ở số dòng, Top 8 (lát cắt Vũ Duy có South Korea thay Brazil) và năm bị ngắt trên biểu đồ xu hướng, vì \texttt{frac} và seed khác nhau.
+
+\section{Câu 2 tổng hợp nhóm}
+Cả ba thành viên đều chọn Seaborn cho báo cáo PDF và Plotly cho dashboard. Seaborn giữ nhãn số và hệ số trên ảnh tĩnh. Plotly giúp hover để đọc \texttt{country}, \texttt{year} và năng lượng sơ cấp khi tìm điểm ngoại lai.

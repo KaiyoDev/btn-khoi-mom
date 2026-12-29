@@ -1,0 +1,14 @@
+\chapter{KẾT LUẬN}
+\label{chap:conclusion}
+
+\section{Những gì nhóm quan sát được}
+Trên cả ba lát cắt, tiêu thụ năng lượng sơ cấp lệch phải: median chỉ khoảng 44 TWh trong khi mean trên 700 TWh. China luôn đứng đầu Top 8. Sản lượng điện và phát thải đi cùng nhau với hệ số khoảng 0,98. Than vẫn là nguồn điện lớn nhất, trên 40\% tổng 6 nguồn trong từng mẫu.
+
+\section{Seaborn và Plotly}
+Seaborn phù hợp báo cáo in: ảnh tĩnh, nhãn số, heatmap có sẵn hệ số. Plotly phù hợp dashboard: hover, zoom và tooltip. Nhóm dùng cả hai trên cùng lát cắt thay vì chọn một thư viện cho mọi việc.
+
+\section{Hạn chế}
+Lấy mẫu ngẫu nhiên làm đứt chuỗi năm trên biểu đồ xu hướng. Cột \texttt{gdp} thiếu nhiều nên không dùng để loại dòng. Một số cột sản lượng theo nguồn cũng thiếu; mỗi notebook xử lý phần cộng tổng theo cách đã ghi trong output của mình.
+
+\section{Hướng làm tiếp}
+Có thể giữ nguyên chuỗi năm khi vẽ xu hướng rồi mới lấy mẫu cho các biểu đồ phân phối, hoặc báo cáo thêm khoảng tin cậy giữa ba lát cắt. Phần dashboard có thể xuất HTML Plotly để xem hover ngoài notebook.

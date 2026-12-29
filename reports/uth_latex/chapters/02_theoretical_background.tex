@@ -1,0 +1,38 @@
+\chapter{CƠ SỞ VÀ QUY ƯỚC BÀI LÀM}
+\label{chap:background}
+
+\section{Cá nhân hóa theo MSSV}
+Với MSSV 9 số cuối, $K = \mathrm{MSSV} \bmod 10$. Nếu chữ số cuối bằng 0 thì $K = 10$. Tỷ lệ lấy mẫu là
+\begin{equation}
+    \mathrm{frac} = 0.80 + 0.01 \times K.
+    \label{eq:frac}
+\end{equation}
+Ba thành viên có tham số khác nhau nên lát cắt khác nhau, dù cùng một file gốc.
+
+\begin{table}[H]
+    \caption{Tham số cá nhân hóa của ba thành viên}
+    \label{tab:tham_so}
+    \centering
+    \begin{tabular}{|l|c|c|c|}
+        \hline
+        \textbf{Thành viên} & \textbf{MSSV} & \textbf{K} & \textbf{frac} \\ \hline
+        Đặng Hoàng Ân & 206014982 & 2 & 0.82 \\ \hline
+        Phan Huỳnh Vũ Duy & 206012436 & 6 & 0.86 \\ \hline
+        Nguyễn Anh Duy & 206008860 & 10 & 0.90 \\ \hline
+    \end{tabular}
+    \source{Tóm tắt hướng dẫn bài thực hành của nhóm}
+\end{table}
+
+\section{Các biến dùng để vẽ}
+\begin{itemize}
+    \item \texttt{primary\_energy\_consumption}: tiêu thụ năng lượng sơ cấp, đơn vị TWh.
+    \item \texttt{energy\_per\_capita}: năng lượng theo đầu người, đơn vị kWh.
+    \item \texttt{electricity\_generation}: sản lượng điện, đơn vị TWh.
+    \item \texttt{greenhouse\_gas\_emissions}: phát thải khí nhà kính.
+    \item Sáu nguồn điện: than, khí, thủy điện, hạt nhân, gió, mặt trời.
+\end{itemize}
+
+Phân phối tiêu thụ sơ cấp lệch phải rất mạnh, nên bài dùng $\log(1+x)$ để giảm lệch trước khi vẽ histogram. Nhóm Cao/Thấp được chia theo trung vị năng lượng/người của từng lát cắt.
+
+\section{Hai thư viện trực quan hóa}
+Seaborn cho ảnh tĩnh, phù hợp báo cáo in vì nhãn số và hệ số tương quan hiện sẵn trên hình \cite{seaborn_docs}. Plotly cho biểu đồ tương tác, phù hợp dashboard vì hover, zoom và tooltip \cite{plotly_docs}. Bài yêu cầu đối chiếu hai thư viện trên cùng lát cắt.

@@ -1,0 +1,25 @@
+\chapter{MỞ ĐẦU}
+\label{chap:introduction}
+
+\section{Bối cảnh đề tài}
+Năng lượng và phát thải khí nhà kính khác nhau rất mạnh giữa các quốc gia. Bộ dữ liệu Our World in Data (\texttt{owid-energy-data.csv}) ghi nhận theo quốc gia--năm nhiều chỉ số: dân số, GDP, tiêu thụ năng lượng sơ cấp, sản lượng điện theo nguồn và phát thải \cite{owid_energy}. Bài thực hành yêu cầu mỗi thành viên tự lấy một lát cắt theo MSSV rồi trực quan hóa bằng Seaborn và Plotly.
+
+\section{Mục tiêu}
+\begin{itemize}
+    \item Khảo sát, lọc, lấy mẫu và làm sạch dữ liệu theo đúng quy ước $K$ và \texttt{frac} của từng MSSV.
+    \item Vẽ 5 nhóm biểu đồ trên cùng lát cắt cá nhân; đối chiếu thư viện tĩnh và thư viện tương tác.
+    \item Giải trình mean, median, lựa chọn thư viện và điểm ngoại lai bằng số khớp output notebook.
+    \item So sánh ba lát cắt của ba thành viên trên cùng bộ lọc.
+\end{itemize}
+
+\section{Phạm vi}
+Dữ liệu gốc có 23.232 dòng và 130 cột, năm 1900--2025. Sau khi bỏ dòng thiếu \texttt{iso\_code} và giữ từ năm 2000, còn 5.418 dòng. Mỗi người lấy mẫu \texttt{frac = 0.80 + 0.01K} với \texttt{random\_state = MSSV}. Không \texttt{dropna} theo cột \texttt{gdp} vì cột này thiếu khoảng một phần ba sau lọc.
+
+\section{Bố cục báo cáo}
+\begin{itemize}
+    \item Chương 1: mở đầu, mục tiêu và phạm vi.
+    \item Chương 2: quy ước cá nhân hóa và ý nghĩa các biến chính.
+    \item Chương 3: sáu bước tiền xử lý và cách vẽ biểu đồ.
+    \item Chương 4: kết quả từng thành viên, so sánh ba lát cắt.
+    \item Chương 5: kết luận, hạn chế và hướng làm tiếp.
+\end{itemize}
