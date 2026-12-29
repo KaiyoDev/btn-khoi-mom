@@ -140,21 +140,21 @@ Việc chung:
 
 Phần cá nhân:
 
-- [ ] Đã mở `notebooks/thanh_vien_3_206008860.ipynb` và chạy được ô cấu hình (`K = 10`, `frac = 0.90`)
-- [ ] Bước 1–6 hoàn thành, biến có hậu tố `_206008860`
-- [ ] Nhóm biểu đồ 1–5: có Seaborn (hoặc Matplotlib ở nhóm 5) và Plotly, tiêu đề có MSSV và K
-- [ ] Đã trả lời câu hỏi 1–3 bằng số liệu từ notebook của mình
-- [ ] Đã lưu ảnh Seaborn của mình vào `figures/`
-- [ ] Restart & Run All notebook của mình không lỗi
-- [ ] Đã viết mục 4 (kết quả Nguyễn Anh Duy) trong báo cáo
-- [ ] Đã ghi prompting cá nhân vào `prompting/PROMPTING_LOG.md`
+- [x] Đã mở `notebooks/thanh_vien_3_206008860.ipynb` và chạy được ô cấu hình (`K = 10`, `frac = 0.90`)
+- [x] Bước 1–6 hoàn thành, biến có hậu tố `_206008860`
+- [x] Nhóm biểu đồ 1–5: có Seaborn (hoặc Matplotlib ở nhóm 5) và Plotly, tiêu đề có MSSV và K
+- [x] Đã trả lời câu hỏi 1–3 bằng số liệu từ notebook của mình
+- [x] Đã lưu ảnh Seaborn của mình vào `figures/`
+- [x] Restart & Run All notebook của mình không lỗi
+- [x] Đã viết mục 4 (kết quả Nguyễn Anh Duy) trong báo cáo
+- [x] Đã ghi prompting cá nhân vào `prompting/PROMPTING_LOG.md`
 - [ ] Đã mở PR vào `main`
 
 Việc chung:
 
 - [ ] Đã kiểm thử Restart & Run All cả 3 notebook
 - [ ] Đã đối chiếu checklist nộp bài: số liệu khớp output, hậu tố `_MSSV`, tiêu đề có MSSV + K
-- [ ] Đã viết phần Câu 2 tổng hợp nhóm (chọn thư viện theo bối cảnh PDF / dashboard)
+- [x] Đã viết phần Câu 2 tổng hợp nhóm (chọn thư viện theo bối cảnh PDF / dashboard)
 
 ## Mức đóng góp khi nộp
 
