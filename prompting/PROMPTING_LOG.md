@@ -31,7 +31,7 @@ Thêm một dòng cho mỗi lần hỏi AI. Có thể giữ bảng này song son
 
 | Ngày | Thành viên | Công cụ AI | Prompt | Kết quả tóm tắt | Đã chỉnh sửa gì |
 | --- | --- | --- | --- | --- | --- |
-|  | Đặng Hoàng Ân |  |  |  |  |
+| 2026-12-29 | Đặng Hoàng Ân | Cursor agent | Bắt đầu dự án, dự án này làm nhiệm vụ của Đặng Hoàng Ân hãy quét những nội dung được phân công và tất cả những dữ liệu trong dự án owid-energy-data.csv hoàn thành bước EDa và comment bằng tiếng việt nhớ lưu prompting vfa chạy thử in ra log cho anh xem đầy đủ chưa làm bước 2 | Đã quét phân công và file `owid-energy-data.csv`. Hoàn thành Bước 1 trên notebook của Ân: đọc CSV vào `df_206014982`, in shape, danh sách 130 cột, kiểu dữ liệu, năm 1900–2025, giá trị thiếu, trùng lặp và describe. Chạy thử không lỗi. Chưa làm Bước 2. | Viết mã Bước 1 kèm chú thích tiếng Việt; đặt tên biến có hậu tố `_206014982`; chưa lọc, chưa lấy mẫu, chưa xử lý thiếu. |
 
 Ghi chú thêm (nếu có):
 
