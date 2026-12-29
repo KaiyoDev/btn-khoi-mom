@@ -32,6 +32,7 @@ Thêm một dòng cho mỗi lần hỏi AI. Có thể giữ bảng này song son
 | Ngày | Thành viên | Công cụ AI | Prompt | Kết quả tóm tắt | Đã chỉnh sửa gì |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-29 | Đặng Hoàng Ân | Cursor agent | Bắt đầu dự án, dự án này làm nhiệm vụ của Đặng Hoàng Ân hãy quét những nội dung được phân công và tất cả những dữ liệu trong dự án owid-energy-data.csv hoàn thành bước EDa và comment bằng tiếng việt nhớ lưu prompting vfa chạy thử in ra log cho anh xem đầy đủ chưa làm bước 2 | Đã quét phân công và file `owid-energy-data.csv`. Hoàn thành Bước 1 trên notebook của Ân: đọc CSV vào `df_206014982`, in shape, danh sách 130 cột, kiểu dữ liệu, năm 1900–2025, giá trị thiếu, trùng lặp và describe. Chạy thử không lỗi. Chưa làm Bước 2. | Viết mã Bước 1 kèm chú thích tiếng Việt; đặt tên biến có hậu tố `_206014982`; chưa lọc, chưa lấy mẫu, chưa xử lý thiếu. |
+| 2026-12-29 | Đặng Hoàng Ân | Cursor agent | làm bước 2 bỏ các dòng bị thiếu iso code giữ từ năm 2000 và chọn ccas cột từ 12 15 cột chính thôi giải thích tại sao chọn | Hoàn thành Bước 2: bỏ dòng thiếu `iso_code`, giữ `year >= 2000`, chọn 15 cột vào `df_loc_206014982`. Sau lọc còn 5418 dòng, 220 quốc gia, năm 2000–2025. `gdp` thiếu 1628/5418 (30.05%). Chạy thử không lỗi. Chưa làm Bước 3. | Viết mã lọc và chọn cột kèm chú thích tiếng Việt, giải thích lý do chọn từng nhóm cột; giữ `gdp` và chưa dropna. |
 
 Ghi chú thêm (nếu có):
 
