@@ -23,7 +23,7 @@ Thêm một dòng cho mỗi lần hỏi AI. Có thể giữ bảng này song son
 
 | Ngày | Thành viên | Công cụ AI | Prompt | Kết quả tóm tắt | Đã chỉnh sửa gì |
 | --- | --- | --- | --- | --- | --- |
-| _YYYY-MM-DD_ | Đặng Hoàng Ân / Phan Huỳnh Vũ Duy / Nguyễn Anh Duy | _tên công cụ_ | _dán prompt_ | _AI trả lời gì, dùng được phần nào_ | _đã sửa mã / nhận xét / số liệu ra sao_ |
+| 2026-12-29 | Phan Huỳnh Vũ Duy | Pi (OpenAI) | dùng codebase quét dự án, User là "Phan Huỳnh Vũ Duy". dựa và hướng dẫn tài liệu thực hiện theo yêu cầu. | Kiểm tra khung notebook và tính mốc đối chiếu từ CSV. | AI sửa ô in MSSV, cài Plotly; sinh viên chưa xác nhận kết quả. |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
@@ -41,7 +41,7 @@ _Điền_
 
 | Ngày | Thành viên | Công cụ AI | Prompt | Kết quả tóm tắt | Đã chỉnh sửa gì |
 | --- | --- | --- | --- | --- | --- |
-|  | Phan Huỳnh Vũ Duy |  |  |  |  |
+| 2026-12-29 | Phan Huỳnh Vũ Duy | Pi (OpenAI) | dùng codebase quét dự án, User là "Phan Huỳnh Vũ Duy". dựa và hướng dẫn tài liệu thực hiện theo yêu cầu. | Kiểm tra khung notebook và tính mốc đối chiếu từ CSV. | AI sửa ô in MSSV, cài Plotly; sinh viên chưa xác nhận kết quả. |
 
 Ghi chú thêm (nếu có):
 
