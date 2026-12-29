@@ -31,7 +31,7 @@ Thêm một dòng cho mỗi lần hỏi AI. Có thể giữ bảng này song son
 
 | Ngày | Thành viên | Công cụ AI | Prompt | Kết quả tóm tắt | Đã chỉnh sửa gì |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 | Đặng Hoàng Ân | Cursor agent | prompting như nào á giờ em tạo 1 phiên cursor để anh làm việc với nó | Tạo nhánh `an/notebook` từ `main`. Chạy ô cấu hình notebook `thanh_vien_1_206014982.ipynb`: MSSV = 206014982, K = 2, frac = 0.82. Ô import chạy được. Đọc được `../data/owid-energy-data.csv` (23232 dòng, 130 cột, năm 1900–2025). Chưa làm Bước 1. | Chưa sửa notebook. Chỉ tạo nhánh làm việc và ghi nhật ký prompting này. |
+|  | Đặng Hoàng Ân |  |  |  |  |
 
 Ghi chú thêm (nếu có):
 
